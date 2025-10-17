@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+</head>
+<body>
+    <h2>This page belongs to @<%=username%></h2>
+    <button>Follower</button>
+    <button>Following</button>
+       
+     <h3>Account that follows you</h3>
+     <ul>
+        <% for(let user of followers){ %>
+             <li><%= user %> </li>
+     <% } %>
+     </ul>
+</body>
+</html>
+
+
+   
